@@ -1,0 +1,14 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Company summary / brief (excluded per request)
+*.docx
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
